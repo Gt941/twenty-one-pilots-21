@@ -1,9 +1,10 @@
-img{
-    200px;
+img {
+    width: 200px;
+    height: auto;
 }
 body {
     text-align: center;
-    font-family: 'arial';
+    font-family: 'airal';
     background: black;
     color: red;
 }
